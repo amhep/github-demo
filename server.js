@@ -6,6 +6,11 @@ app.get('/', (req, res) => {
   res.send('Hello world!');
 });
 
+
+app.get('/compliment', (req, res) => {
+  res.send('You are cooler than Ben!');
+});
+        
 app.get('/hello', (req, res) => {
   res.send('Hello!');
 });
