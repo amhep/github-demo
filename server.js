@@ -6,6 +6,10 @@ app.get('/', (req, res) => {
   res.send('Hello world!');
 });
 
+app.get('/hello', (req, res) => {
+  res.send('Hello!');
+});
+
 app.listen(port, () => {
   console.log(`Server running on this port: ${port}`);
 });
